@@ -1,7 +1,7 @@
 ## Welcome to the instautils!!!
 
 InstaUtils is an Android library written in **Java**.
-It's main purpose is to get the direct download link fot public instagram posts.
+It's main purpose is to get the direct download link for public instagram posts.
 
 Currently this project is on starting stage.
 
