@@ -11,5 +11,6 @@ To report an issue, [create an issue](https://github.com/SanjayDevTech/instautil
 ### Features
 - Image download url retrieving from a Insta post
 - Video download url retrieving from a Insta post
+- DP download url retrieving from a Profile link
 
 We will add more features soon...
